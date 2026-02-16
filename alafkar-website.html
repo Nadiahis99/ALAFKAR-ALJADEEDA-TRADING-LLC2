@@ -1,0 +1,1705 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALAFKAR ALJADEEDA TRADING LLC | الأفكار الجديدة للتجارة</title>
+    <meta name="description" content="Professional trading company in Dubai specializing in textiles, garments, and cosmetics wholesale distribution.">
+    <meta name="keywords" content="trading, textiles, garments, cosmetics, wholesale, Dubai, B2B">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Crimson+Pro:wght@300;400;500;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-gold: #C9A961;
+            --deep-navy: #1a1f2e;
+            --soft-cream: #F8F6F3;
+            --warm-white: #FFFFFF;
+            --text-dark: #2C2C2C;
+            --text-light: #6B6B6B;
+            --border-light: #E5E1DA;
+            --accent-copper: #B87333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Crimson Pro', 'Amiri', serif;
+            background: var(--warm-white);
+            color: var(--text-dark);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        body[dir="rtl"] {
+            font-family: 'Amiri', 'Crimson Pro', serif;
+        }
+
+        /* Language Toggle */
+        .lang-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            background: var(--deep-navy);
+            border-radius: 50px;
+            padding: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            display: flex;
+            gap: 5px;
+        }
+
+        body[dir="rtl"] .lang-toggle {
+            right: auto;
+            left: 20px;
+        }
+
+        .lang-btn {
+            padding: 10px 20px;
+            border: none;
+            background: transparent;
+            color: var(--soft-cream);
+            cursor: pointer;
+            border-radius: 50px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            font-size: 14px;
+        }
+
+        .lang-btn.active {
+            background: var(--primary-gold);
+            color: var(--deep-navy);
+        }
+
+        .lang-btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--deep-navy);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            animation: slideDown 0.5s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo-area {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .company-name-en {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--primary-gold);
+            letter-spacing: 1px;
+        }
+
+        .company-name-ar {
+            font-family: 'Amiri', serif;
+            font-size: 20px;
+            color: var(--soft-cream);
+            font-weight: 400;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+            align-items: center;
+        }
+
+        .nav-menu a {
+            color: var(--soft-cream);
+            text-decoration: none;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 5px 0;
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-gold);
+            transition: width 0.3s ease;
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .nav-menu a:hover {
+            color: var(--primary-gold);
+        }
+
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 10px;
+        }
+
+        .menu-toggle span {
+            width: 25px;
+            height: 3px;
+            background: var(--primary-gold);
+            transition: all 0.3s ease;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--deep-navy) 0%, #2a3142 100%);
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(201, 169, 97, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(184, 115, 51, 0.08) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 60px 40px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', 'Amiri', serif;
+            font-size: 56px;
+            color: var(--primary-gold);
+            margin-bottom: 15px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+
+        .hero .subtitle {
+            font-size: 32px;
+            color: var(--soft-cream);
+            margin-bottom: 25px;
+            font-weight: 400;
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+
+        .hero .tagline {
+            font-size: 20px;
+            color: var(--soft-cream);
+            opacity: 0.9;
+            margin-bottom: 20px;
+            animation: fadeInUp 1s ease 0.6s both;
+        }
+
+        .license-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 2px solid var(--primary-gold);
+            border-radius: 50px;
+            padding: 15px 40px;
+            margin-top: 30px;
+            animation: fadeInUp 1s ease 0.8s both;
+        }
+
+        .license-badge strong {
+            color: var(--primary-gold);
+            font-size: 18px;
+            margin-right: 10px;
+        }
+
+        body[dir="rtl"] .license-badge strong {
+            margin-right: 0;
+            margin-left: 10px;
+        }
+
+        .license-badge span {
+            color: var(--warm-white);
+            font-size: 18px;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 100px 40px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', 'Amiri', serif;
+            font-size: 42px;
+            color: var(--deep-navy);
+            margin-bottom: 20px;
+            text-align: center;
+            position: relative;
+            padding-bottom: 20px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--primary-gold);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-light);
+            font-size: 18px;
+            margin-bottom: 60px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-top: 50px;
+            align-items: center;
+        }
+
+        .about-text p {
+            font-size: 18px;
+            line-height: 1.9;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .stat-card {
+            background: var(--soft-cream);
+            padding: 35px;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid var(--border-light);
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-gold);
+            box-shadow: 0 10px 30px rgba(201, 169, 97, 0.2);
+        }
+
+        .stat-number {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--primary-gold);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .stat-label {
+            font-size: 16px;
+            color: var(--text-light);
+            margin-top: 10px;
+        }
+
+        /* Activities Section */
+        .activities-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .activity-card {
+            background: var(--warm-white);
+            border: 2px solid var(--border-light);
+            border-radius: 20px;
+            padding: 45px 35px;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .activity-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--primary-gold);
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+
+        .activity-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .activity-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            border-color: var(--primary-gold);
+        }
+
+        .activity-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .activity-card h3 {
+            font-family: 'Playfair Display', 'Amiri', serif;
+            font-size: 26px;
+            color: var(--deep-navy);
+            margin-bottom: 15px;
+        }
+
+        .activity-card p {
+            color: var(--text-light);
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        /* Services Section */
+        .services-section {
+            background: var(--soft-cream);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 35px;
+            margin-top: 50px;
+        }
+
+        .service-card {
+            background: var(--warm-white);
+            padding: 40px 30px;
+            border-radius: 15px;
+            border-left: 5px solid var(--primary-gold);
+            transition: all 0.3s ease;
+        }
+
+        body[dir="rtl"] .service-card {
+            border-left: none;
+            border-right: 5px solid var(--primary-gold);
+        }
+
+        .service-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        body[dir="rtl"] .service-card:hover {
+            transform: translateX(-5px);
+        }
+
+        .service-card h3 {
+            font-size: 22px;
+            color: var(--deep-navy);
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', 'Amiri', serif;
+        }
+
+        .service-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .service-card li {
+            padding: 8px 0;
+            color: var(--text-light);
+            position: relative;
+            padding-left: 25px;
+        }
+
+        body[dir="rtl"] .service-card li {
+            padding-left: 0;
+            padding-right: 25px;
+        }
+
+        .service-card li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--primary-gold);
+            font-weight: bold;
+        }
+
+        body[dir="rtl"] .service-card li::before {
+            left: auto;
+            right: 0;
+        }
+
+        /* Compliance Section */
+        .compliance-section {
+            background: linear-gradient(135deg, var(--deep-navy) 0%, #2a3142 100%);
+            color: var(--warm-white);
+        }
+
+        .compliance-section .section-title {
+            color: var(--primary-gold);
+        }
+
+        .compliance-section .section-subtitle {
+            color: var(--soft-cream);
+        }
+
+        .compliance-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .compliance-badges {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+
+        .compliance-badge {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 30px 40px;
+            border-radius: 15px;
+            border: 2px solid var(--primary-gold);
+            min-width: 180px;
+        }
+
+        .compliance-badge h4 {
+            font-size: 20px;
+            color: var(--primary-gold);
+            margin-bottom: 10px;
+        }
+
+        .compliance-text {
+            font-size: 17px;
+            line-height: 1.9;
+            color: var(--soft-cream);
+            margin: 30px 0;
+        }
+
+        /* Company Info Section */
+        .company-info-section {
+            background: var(--soft-cream);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .info-card {
+            background: var(--warm-white);
+            padding: 40px;
+            border-radius: 20px;
+            border: 2px solid var(--border-light);
+            transition: all 0.3s ease;
+        }
+
+        .info-card:hover {
+            border-color: var(--primary-gold);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .info-card h3 {
+            font-family: 'Playfair Display', 'Amiri', serif;
+            font-size: 24px;
+            color: var(--deep-navy);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .info-card .icon {
+            color: var(--primary-gold);
+            font-size: 28px;
+        }
+
+        .info-item {
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-light);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .info-item:last-child {
+            border-bottom: none;
+        }
+
+        .info-label {
+            color: var(--text-light);
+            font-size: 15px;
+        }
+
+        .info-value {
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 16px;
+            text-align: right;
+        }
+
+        body[dir="rtl"] .info-value {
+            text-align: left;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: var(--warm-white);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-top: 50px;
+        }
+
+        .contact-form {
+            background: var(--soft-cream);
+            padding: 50px;
+            border-radius: 20px;
+            border: 2px solid var(--border-light);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--text-dark);
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid var(--border-light);
+            border-radius: 10px;
+            font-family: 'Crimson Pro', 'Amiri', serif;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            background: var(--warm-white);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-gold);
+            box-shadow: 0 0 0 3px rgba(201, 169, 97, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-btn {
+            background: var(--primary-gold);
+            color: var(--deep-navy);
+            padding: 15px 50px;
+            border: none;
+            border-radius: 50px;
+            font-size: 17px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Crimson Pro', 'Amiri', serif;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            background: var(--accent-copper);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(201, 169, 97, 0.3);
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .contact-card {
+            background: var(--soft-cream);
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid var(--primary-gold);
+        }
+
+        body[dir="rtl"] .contact-card {
+            border-left: none;
+            border-right: 5px solid var(--primary-gold);
+        }
+
+        .contact-card h4 {
+            font-size: 20px;
+            color: var(--deep-navy);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .contact-card .icon {
+            color: var(--primary-gold);
+            font-size: 24px;
+        }
+
+        .contact-card p {
+            color: var(--text-dark);
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .contact-card a {
+            color: var(--primary-gold);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-card a:hover {
+            color: var(--accent-copper);
+            text-decoration: underline;
+        }
+
+        .map-container {
+            margin-top: 30px;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 2px solid var(--border-light);
+            height: 300px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--deep-navy);
+            color: var(--soft-cream);
+            padding: 60px 40px 30px;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 50px;
+            margin-bottom: 40px;
+            text-align: left;
+        }
+
+        body[dir="rtl"] .footer-grid {
+            text-align: right;
+        }
+
+        .footer-section h4 {
+            font-family: 'Playfair Display', 'Amiri', serif;
+            font-size: 20px;
+            color: var(--primary-gold);
+            margin-bottom: 20px;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: var(--soft-cream);
+            line-height: 1.8;
+            font-size: 15px;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .footer-section a:hover {
+            color: var(--primary-gold);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(201, 169, 97, 0.3);
+            padding-top: 30px;
+            margin-top: 40px;
+        }
+
+        .footer-bottom p {
+            font-size: 14px;
+            color: var(--soft-cream);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .activities-grid,
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .about-content,
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            body[dir="rtl"] .footer-grid {
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--deep-navy);
+                flex-direction: column;
+                padding: 20px;
+                box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero .subtitle {
+                font-size: 24px;
+            }
+
+            .activities-grid,
+            .services-grid,
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-stats {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 60px 20px;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+        }
+
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Hidden Language Content */
+        .lang-content {
+            display: none;
+        }
+
+        .lang-content.active {
+            display: block;
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            background: #4CAF50;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: center;
+            animation: slideInDown 0.5s ease;
+        }
+
+        @keyframes slideInDown {
+            from {
+                transform: translateY(-20px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .success-message.show {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- Language Toggle -->
+    <div class="lang-toggle">
+        <button class="lang-btn active" onclick="switchLang('en')" data-lang="en">EN</button>
+        <button class="lang-btn" onclick="switchLang('ar')" data-lang="ar">عربي</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo-area">
+                <div class="company-name-en">ALAFKAR ALJADEEDA</div>
+                <div class="company-name-ar">الأفكار الجديدة للتجارة</div>
+            </div>
+            
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link-en">Home</a><a href="#home" class="nav-link-ar" style="display:none;">الرئيسية</a></li>
+                <li><a href="#about" class="nav-link-en">About</a><a href="#about" class="nav-link-ar" style="display:none;">عن الشركة</a></li>
+                <li><a href="#activities" class="nav-link-en">Activities</a><a href="#activities" class="nav-link-ar" style="display:none;">الأنشطة</a></li>
+                <li><a href="#services" class="nav-link-en">Services</a><a href="#services" class="nav-link-ar" style="display:none;">الخدمات</a></li>
+                <li><a href="#compliance" class="nav-link-en">Compliance</a><a href="#compliance" class="nav-link-ar" style="display:none;">الامتثال</a></li>
+                <li><a href="#contact" class="nav-link-en">Contact</a><a href="#contact" class="nav-link-ar" style="display:none;">اتصل بنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <!-- English Version -->
+            <div class="lang-content active" data-lang="en">
+                <h1>ALAFKAR ALJADEEDA TRADING LLC</h1>
+                <p class="subtitle">الأفكار الجديدة للتجارة ش ذ م م</p>
+                <p class="tagline">Your Trusted Partner in Quality Trading Solutions</p>
+                <p class="tagline">Specializing in Textiles, Garments & Cosmetics Distribution</p>
+                <div class="license-badge">
+                    <strong>Licensed & Regulated:</strong>
+                    <span>Dubai Department of Economy & Tourism</span>
+                </div>
+            </div>
+
+            <!-- Arabic Version -->
+            <div class="lang-content" data-lang="ar">
+                <h1>الأفكار الجديدة للتجارة ش ذ م م</h1>
+                <p class="subtitle">ALAFKAR ALJADEEDA TRADING LLC</p>
+                <p class="tagline">شريكك الموثوق في حلول التجارة عالية الجودة</p>
+                <p class="tagline">متخصصون في توزيع الأقمشة والملابس ومستحضرات التجميل</p>
+                <div class="license-badge">
+                    <strong>مرخصة ومنظمة من:</strong>
+                    <span>دائرة الاقتصاد والسياحة في دبي</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <!-- English Version -->
+        <div class="lang-content active" data-lang="en">
+            <h2 class="section-title">About ALAFKAR ALJADEEDA</h2>
+            <p class="section-subtitle">Excellence in Trading Since 2023</p>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p>ALAFKAR ALJADEEDA TRADING LLC is a professionally managed trading company based in Dubai, United Arab Emirates, specializing in the wholesale distribution of premium textiles, garments, and cosmetics.</p>
+                    
+                    <p>Established in 2023, we have quickly built a reputation for reliability, quality, and professional service in the B2B trading sector. Our commitment to excellence and compliance makes us a trusted partner for suppliers, manufacturers, and distributors across the region.</p>
+                    
+                    <p>Operating under the full authorization of the Dubai Department of Economy & Tourism, we maintain the highest standards of corporate governance, financial transparency, and regulatory compliance.</p>
+                </div>
+                
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">2023</div>
+                        <div class="stat-label">Established</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">B2B</div>
+                        <div class="stat-label">Business Model</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Core Sectors</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Compliance Rate</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Arabic Version -->
+        <div class="lang-content" data-lang="ar">
+            <h2 class="section-title">عن الأفكار الجديدة</h2>
+            <p class="section-subtitle">التميز في التجارة منذ عام 2023</p>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p>الأفكار الجديدة للتجارة ش ذ م م هي شركة تجارية تدار بشكل احترافي ومقرها دبي، الإمارات العربية المتحدة، متخصصة في التوزيع بالجملة للأقمشة الفاخرة والملابس ومستحضرات التجميل.</p>
+                    
+                    <p>تأسست في عام 2023، وقد بنينا بسرعة سمعة قوية من حيث الموثوقية والجودة والخدمة الاحترافية في قطاع التجارة بين الشركات. التزامنا بالتميز والامتثال يجعلنا شريكًا موثوقًا للموردين والمصنعين والموزعين في جميع أنحاء المنطقة.</p>
+                    
+                    <p>نعمل بموجب ترخيص كامل من دائرة الاقتصاد والسياحة في دبي، ونحافظ على أعلى معايير حوكمة الشركات والشفافية المالية والامتثال التنظيمي.</p>
+                </div>
+                
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">2023</div>
+                        <div class="stat-label">تأسست</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">B2B</div>
+                        <div class="stat-label">نموذج الأعمال</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">القطاعات الأساسية</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">معدل الامتثال</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Activities Section -->
+    <section id="activities" style="background: var(--soft-cream);">
+        <!-- English Version -->
+        <div class="lang-content active" data-lang="en">
+            <h2 class="section-title">Business Activities</h2>
+            <p class="section-subtitle">Specialized Trading Solutions Across Multiple Sectors</p>
+            
+            <div class="activities-grid">
+                <div class="activity-card">
+                    <span class="activity-icon">🧵</span>
+                    <h3>Textiles Trading</h3>
+                    <p>Premium quality fabrics and textile materials for commercial and industrial applications. We source and supply a wide range of textile products meeting international quality standards.</p>
+                </div>
+                
+                <div class="activity-card">
+                    <span class="activity-icon">👔</span>
+                    <h3>Garments Distribution</h3>
+                    <p>Wholesale distribution of ready-made garments and apparel. Our network connects manufacturers with retailers, ensuring timely delivery and quality assurance.</p>
+                </div>
+                
+                <div class="activity-card">
+                    <span class="activity-icon">💄</span>
+                    <h3>Cosmetics Supply</h3>
+                    <p>Authorized distribution of cosmetics and beauty products. We maintain strict quality control and regulatory compliance for all cosmetic merchandise.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Arabic Version -->
+        <div class="lang-content" data-lang="ar">
+            <h2 class="section-title">الأنشطة التجارية</h2>
+            <p class="section-subtitle">حلول تجارية متخصصة عبر قطاعات متعددة</p>
+            
+            <div class="activities-grid">
+                <div class="activity-card">
+                    <span class="activity-icon">🧵</span>
+                    <h3>تجارة الأقمشة</h3>
+                    <p>أقمشة ومواد نسيجية عالية الجودة للتطبيقات التجارية والصناعية. نقوم بتوريد مجموعة واسعة من المنتجات النسيجية التي تلبي معايير الجودة الدولية.</p>
+                </div>
+                
+                <div class="activity-card">
+                    <span class="activity-icon">👔</span>
+                    <h3>توزيع الملابس</h3>
+                    <p>توزيع بالجملة للملابس الجاهزة. شبكتنا تربط المصنعين بتجار التجزئة، مما يضمن التسليم في الوقت المناسب وضمان الجودة.</p>
+                </div>
+                
+                <div class="activity-card">
+                    <span class="activity-icon">💄</span>
+                    <h3>توريد مستحضرات التجميل</h3>
+                    <p>توزيع معتمد لمستحضرات التجميل ومنتجات العناية بالجمال. نحافظ على رقابة صارمة على الجودة والامتثال التنظيمي لجميع منتجات التجميل.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <!-- English Version -->
+        <div class="lang-content active" data-lang="en">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive B2B Trading Solutions</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Wholesale Trading</h3>
+                    <ul>
+                        <li>Bulk procurement services</li>
+                        <li>Competitive wholesale pricing</li>
+                        <li>Quality assurance protocols</li>
+                        <li>Flexible order quantities</li>
+                        <li>Regular supply agreements</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Import & Export</h3>
+                    <ul>
+                        <li>International sourcing</li>
+                        <li>Customs clearance support</li>
+                        <li>Documentation handling</li>
+                        <li>Logistics coordination</li>
+                        <li>Multi-country operations</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Distribution Network</h3>
+                    <ul>
+                        <li>Regional distribution channels</li>
+                        <li>Warehousing solutions</li>
+                        <li>Inventory management</li>
+                        <li>Timely delivery systems</li>
+                        <li>Supply chain optimization</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Arabic Version -->
+        <div class="lang-content" data-lang="ar">
+            <h2 class="section-title">خدماتنا</h2>
+            <p class="section-subtitle">حلول تجارية شاملة بين الشركات</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>تجارة الجملة</h3>
+                    <ul>
+                        <li>خدمات المشتريات بالجملة</li>
+                        <li>أسعار الجملة التنافسية</li>
+                        <li>بروتوكولات ضمان الجودة</li>
+                        <li>كميات طلب مرنة</li>
+                        <li>اتفاقيات التوريد المنتظمة</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <h3>الاستيراد والتصدير</h3>
+                    <ul>
+                        <li>التوريد الدولي</li>
+                        <li>دعم التخليص الجمركي</li>
+                        <li>معالجة الوثائق</li>
+                        <li>تنسيق الخدمات اللوجستية</li>
+                        <li>العمليات متعددة البلدان</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <h3>شبكة التوزيع</h3>
+                    <ul>
+                        <li>قنوات التوزيع الإقليمية</li>
+                        <li>حلول التخزين</li>
+                        <li>إدارة المخزون</li>
+                        <li>أنظمة التسليم في الوقت المناسب</li>
+                        <li>تحسين سلسلة التوريد</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compliance Section -->
+    <section id="compliance" class="compliance-section">
+        <!-- English Version -->
+        <div class="lang-content active" data-lang="en">
+            <h2 class="section-title">Compliance & Corporate Governance</h2>
+            <p class="section-subtitle">Committed to Regulatory Excellence and Ethical Business Practices</p>
+            
+            <div class="compliance-content">
+                <div class="compliance-badges">
+                    <div class="compliance-badge">
+                        <h4>AML Compliant</h4>
+                        <p>Anti-Money Laundering</p>
+                    </div>
+                    <div class="compliance-badge">
+                        <h4>KYC Standards</h4>
+                        <p>Know Your Customer</p>
+                    </div>
+                    <div class="compliance-badge">
+                        <h4>UAE Regulated</h4>
+                        <p>DET Licensed</p>
+                    </div>
+                </div>
+                
+                <p class="compliance-text">
+                    ALAFKAR ALJADEEDA TRADING LLC operates in full compliance with UAE Federal Laws and regulations set forth by the Dubai Department of Economy & Tourism. We maintain comprehensive Anti-Money Laundering (AML) and Know Your Customer (KYC) procedures in accordance with international best practices and local regulatory requirements.
+                </p>
+                
+                <p class="compliance-text">
+                    Our corporate governance framework ensures transparency, accountability, and ethical conduct in all business operations. We are committed to maintaining the highest standards of financial integrity and regulatory compliance, making us a trusted partner for banks, financial institutions, and business partners.
+                </p>
+            </div>
+        </div>
+
+        <!-- Arabic Version -->
+        <div class="lang-content" data-lang="ar">
+            <h2 class="section-title">الامتثال وحوكمة الشركات</h2>
+            <p class="section-subtitle">ملتزمون بالتميز التنظيمي وممارسات الأعمال الأخلاقية</p>
+            
+            <div class="compliance-content">
+                <div class="compliance-badges">
+                    <div class="compliance-badge">
+                        <h4>متوافق مع مكافحة غسل الأموال</h4>
+                        <p>AML</p>
+                    </div>
+                    <div class="compliance-badge">
+                        <h4>معايير اعرف عميلك</h4>
+                        <p>KYC</p>
+                    </div>
+                    <div class="compliance-badge">
+                        <h4>منظم من الإمارات</h4>
+                        <p>مرخص من دائرة الاقتصاد</p>
+                    </div>
+                </div>
+                
+                <p class="compliance-text">
+                    تعمل الأفكار الجديدة للتجارة ش ذ م م في امتثال تام للقوانين الاتحادية للإمارات واللوائح التي وضعتها دائرة الاقتصاد والسياحة في دبي. نحافظ على إجراءات شاملة لمكافحة غسل الأموال (AML) واعرف عميلك (KYC) وفقًا لأفضل الممارسات الدولية والمتطلبات التنظيمية المحلية.
+                </p>
+                
+                <p class="compliance-text">
+                    يضمن إطار حوكمة الشركات لدينا الشفافية والمساءلة والسلوك الأخلاقي في جميع العمليات التجارية. نحن ملتزمون بالحفاظ على أعلى معايير النزاهة المالية والامتثال التنظيمي، مما يجعلنا شريكًا موثوقًا للبنوك والمؤسسات المالية وشركاء الأعمال.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Information Section -->
+    <section class="company-info-section">
+        <!-- English Version -->
+        <div class="lang-content active" data-lang="en">
+            <h2 class="section-title">Company Information</h2>
+            <p class="section-subtitle">Official Corporate Details</p>
+            
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3><span class="icon">📋</span> Registration Details</h3>
+                    <div class="info-item">
+                        <span class="info-label">Legal Name:</span>
+                        <span class="info-value">ALAFKAR ALJADEEDA TRADING LLC</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Arabic Name:</span>
+                        <span class="info-value">الأفكار الجديدة للتجارة ش ذ م م</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">License Number:</span>
+                        <span class="info-value">1218525</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Issued By:</span>
+                        <span class="info-value">Dubai Department of Economy & Tourism</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Established:</span>
+                        <span class="info-value">2023</span>
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <h3><span class="icon">📍</span> Location Details</h3>
+                    <div class="info-item">
+                        <span class="info-label">Office:</span>
+                        <span class="info-value">OFFICE 206, Alothman Building</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Area:</span>
+                        <span class="info-value">Almurar</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">City:</span>
+                        <span class="info-value">Dubai</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Country:</span>
+                        <span class="info-value">United Arab Emirates</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Postal Code:</span>
+                        <span class="info-value">379570</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Arabic Version -->
+        <div class="lang-content" data-lang="ar">
+            <h2 class="section-title">معلومات الشركة</h2>
+            <p class="section-subtitle">التفاصيل الرسمية للشركة</p>
+            
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3><span class="icon">📋</span> تفاصيل التسجيل</h3>
+                    <div class="info-item">
+                        <span class="info-label">الاسم القانوني:</span>
+                        <span class="info-value">ALAFKAR ALJADEEDA TRADING LLC</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">الاسم بالعربية:</span>
+                        <span class="info-value">الأفكار الجديدة للتجارة ش ذ م م</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">رقم الرخصة:</span>
+                        <span class="info-value">1218525</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">صادرة من:</span>
+                        <span class="info-value">دائرة الاقتصاد والسياحة في دبي</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">تأسست:</span>
+                        <span class="info-value">2023</span>
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <h3><span class="icon">📍</span> تفاصيل الموقع</h3>
+                    <div class="info-item">
+                        <span class="info-label">المكتب:</span>
+                        <span class="info-value">مكتب 206، مبنى العثمان</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">المنطقة:</span>
+                        <span class="info-value">المرر</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">المدينة:</span>
+                        <span class="info-value">دبي</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">الدولة:</span>
+                        <span class="info-value">الإمارات العربية المتحدة</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">الرمز البريدي:</span>
+                        <span class="info-value">379570</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <!-- English Version -->
+        <div class="lang-content active" data-lang="en">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">Get in Touch with Our Team</p>
+            
+            <div class="contact-container">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Company Name *</label>
+                            <input type="text" id="company" name="company" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Send Message</button>
+                        <div class="success-message" id="successMessage">
+                            Thank you for contacting us! We will get back to you soon.
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h4><span class="icon">📍</span> Office Address</h4>
+                        <p>OFFICE 206, Alothman Building<br>
+                        Almurar, Dubai<br>
+                        United Arab Emirates<br>
+                        Postal Code: 379570</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <h4><span class="icon">📞</span> Phone</h4>
+                        <p><a href="tel:+97142543299">+971-4254-3299</a></p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <h4><span class="icon">📧</span> Email</h4>
+                        <p><a href="mailto:info@alafkaraljadeeda.ae">info@alafkaraljadeeda.ae</a></p>
+                    </div>
+                    
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3608.3741881959676!2d55.33260087541195!3d25.258395729047773!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f5cdf37de6b47%3A0x7d5e0c1e7e5e0c1e!2sAl%20Murar%2C%20Dubai!5e0!3m2!1sen!2sae!4v1690000000000!5m2!1sen!2sae" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Arabic Version -->
+        <div class="lang-content" data-lang="ar">
+            <h2 class="section-title">اتصل بنا</h2>
+            <p class="section-subtitle">تواصل مع فريقنا</p>
+            
+            <div class="contact-container">
+                <div class="contact-form">
+                    <form id="contactFormAr">
+                        <div class="form-group">
+                            <label for="nameAr">الاسم الكامل *</label>
+                            <input type="text" id="nameAr" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="companyAr">اسم الشركة *</label>
+                            <input type="text" id="companyAr" name="company" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="emailAr">البريد الإلكتروني *</label>
+                            <input type="email" id="emailAr" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phoneAr">رقم الهاتف</label>
+                            <input type="tel" id="phoneAr" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="messageAr">الرسالة *</label>
+                            <textarea id="messageAr" name="message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">إرسال الرسالة</button>
+                        <div class="success-message" id="successMessageAr">
+                            شكراً لتواصلك معنا! سنعاود الاتصال بك قريباً.
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h4><span class="icon">📍</span> عنوان المكتب</h4>
+                        <p>مكتب 206، مبنى العثمان<br>
+                        المرر، دبي<br>
+                        الإمارات العربية المتحدة<br>
+                        الرمز البريدي: 379570</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <h4><span class="icon">📞</span> الهاتف</h4>
+                        <p><a href="tel:+97142543299">3299-4254-971+</a></p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <h4><span class="icon">📧</span> البريد الإلكتروني</h4>
+                        <p><a href="mailto:info@alafkaraljadeeda.ae">info@alafkaraljadeeda.ae</a></p>
+                    </div>
+                    
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3608.3741881959676!2d55.33260087541195!3d25.258395729047773!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f5cdf37de6b47%3A0x7d5e0c1e7e5e0c1e!2sAl%20Murar%2C%20Dubai!5e0!3m2!1sar!2sae!4v1690000000000!5m2!1sar!2sae" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <!-- English Version -->
+            <div class="lang-content active" data-lang="en">
+                <div class="footer-grid">
+                    <div class="footer-section">
+                        <h4>ALAFKAR ALJADEEDA TRADING LLC</h4>
+                        <p>Professional trading company specializing in textiles, garments, and cosmetics wholesale distribution.</p>
+                        <p style="margin-top: 20px;">
+                            <strong>License No:</strong> 1218525<br>
+                            <strong>Issued By:</strong> Dubai Department of Economy & Tourism
+                        </p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <a href="#about">About Us</a>
+                        <a href="#activities">Business Activities</a>
+                        <a href="#services">Our Services</a>
+                        <a href="#compliance">Compliance</a>
+                        <a href="#contact">Contact Us</a>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Contact Information</h4>
+                        <p>OFFICE 206, Alothman Building<br>
+                        Almurar, Dubai, UAE</p>
+                        <p>Phone: <a href="tel:+97142543299">+971-4254-3299</a></p>
+                        <p>Email: <a href="mailto:info@alafkaraljadeeda.ae">info@alafkaraljadeeda.ae</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Arabic Version -->
+            <div class="lang-content" data-lang="ar">
+                <div class="footer-grid">
+                    <div class="footer-section">
+                        <h4>الأفكار الجديدة للتجارة ش ذ م م</h4>
+                        <p>شركة تجارية احترافية متخصصة في توزيع الأقمشة والملابس ومستحضرات التجميل بالجملة.</p>
+                        <p style="margin-top: 20px;">
+                            <strong>رقم الرخصة:</strong> 1218525<br>
+                            <strong>صادرة من:</strong> دائرة الاقتصاد والسياحة في دبي
+                        </p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>روابط سريعة</h4>
+                        <a href="#about">عن الشركة</a>
+                        <a href="#activities">الأنشطة التجارية</a>
+                        <a href="#services">خدماتنا</a>
+                        <a href="#compliance">الامتثال</a>
+                        <a href="#contact">اتصل بنا</a>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>معلومات الاتصال</h4>
+                        <p>مكتب 206، مبنى العثمان<br>
+                        المرر، دبي، الإمارات</p>
+                        <p>الهاتف: <a href="tel:+97142543299">3299-4254-971+</a></p>
+                        <p>البريد: <a href="mailto:info@alafkaraljadeeda.ae">info@alafkaraljadeeda.ae</a></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023-2026 ALAFKAR ALJADEEDA TRADING LLC. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Language Switching Functionality
+        function switchLang(lang) {
+            const html = document.documentElement;
+            const allContent = document.querySelectorAll('.lang-content');
+            const langBtns = document.querySelectorAll('.lang-btn');
+            const navLinksEn = document.querySelectorAll('.nav-link-en');
+            const navLinksAr = document.querySelectorAll('.nav-link-ar');
+            
+            // Update HTML attributes
+            if (lang === 'ar') {
+                html.setAttribute('lang', 'ar');
+                html.setAttribute('dir', 'rtl');
+            } else {
+                html.setAttribute('lang', 'en');
+                html.setAttribute('dir', 'ltr');
+            }
+            
+            // Show/hide content
+            allContent.forEach(content => {
+                if (content.getAttribute('data-lang') === lang) {
+                    content.classList.add('active');
+                } else {
+                    content.classList.remove('active');
+                }
+            });
+            
+            // Update navigation links
+            if (lang === 'ar') {
+                navLinksEn.forEach(link => link.style.display = 'none');
+                navLinksAr.forEach(link => link.style.display = 'inline');
+            } else {
+                navLinksEn.forEach(link => link.style.display = 'inline');
+                navLinksAr.forEach(link => link.style.display = 'none');
+            }
+            
+            // Update active button
+            langBtns.forEach(btn => {
+                if (btn.getAttribute('data-lang') === lang) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+            
+            // Store preference
+            localStorage.setItem('preferredLanguage', lang);
+        }
+        
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+        
+        // Form Submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('successMessage').classList.add('show');
+            this.reset();
+            setTimeout(() => {
+                document.getElementById('successMessage').classList.remove('show');
+            }, 5000);
+        });
+        
+        document.getElementById('contactFormAr').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('successMessageAr').classList.add('show');
+            this.reset();
+            setTimeout(() => {
+                document.getElementById('successMessageAr').classList.remove('show');
+            }, 5000);
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('navMenu').classList.remove('active');
+                }
+            });
+        });
+        
+        // Load preferred language on page load
+        window.addEventListener('DOMContentLoaded', function() {
+            const preferredLang = localStorage.getItem('preferredLanguage') || 'en';
+            if (preferredLang === 'ar') {
+                switchLang('ar');
+            }
+        });
+        
+        // Navbar scroll effect
+        let lastScroll = 0;
+        const navbar = document.getElementById('navbar');
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > lastScroll && currentScroll > 100) {
+                navbar.style.transform = 'translateY(-100%)';
+            } else {
+                navbar.style.transform = 'translateY(0)';
+            }
+            
+            lastScroll = currentScroll;
+        });
+    </script>
+</body>
+</html>
